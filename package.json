@@ -1,0 +1,8 @@
+{
+  "name": "maintainers-coffee-funding-example",
+  "version": "0.0.0",
+  "private": true,
+  "license": "Unlicense",
+  "description": "Example npm funding metadata for Maintainers Coffee",
+  "funding": "https://maintainers.coffee/github/theorderingmachine"
+}
